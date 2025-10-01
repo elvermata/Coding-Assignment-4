@@ -1,0 +1,5 @@
+pandas
+plotly
+psycopg2-binary
+streamlit==1.36.0
+supabase==2.4.0
